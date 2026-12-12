@@ -255,7 +255,8 @@ function place() {
     p.style.display = settings.visible ? '' : 'none';
     p.classList.toggle('wt-folded', !!settings.collapsed);
     const w = p.offsetWidth > 0 && p.offsetWidth <= 460 ? p.offsetWidth : 400, h = p.offsetHeight || 60;
-    let { x, y } = settings.pos || { x: innerWidth - w - 16, y: 64 };
+    // Default spot sits left of Lite Tracker's default corner so the two panels don't overlap.
+    let { x, y } = settings.pos || { x: innerWidth - w - 332, y: 64 };
     x = Math.max(0, Math.min(x, innerWidth - Math.min(w, 120)));
     y = Math.max(0, Math.min(y, innerHeight - Math.min(h, 44)));
     p.style.left = x + 'px'; p.style.top = y + 'px';
