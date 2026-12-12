@@ -1,0 +1,12 @@
+{
+    "display_name": "War Table (ST-Fight)",
+    "loading_order": 110,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "leonlienid-afk",
+    "version": "1.0.0",
+    "homePage": "https://github.com/leonlienid-afk/ST-Fight",
+    "auto_update": true
+}
